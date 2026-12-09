@@ -39,15 +39,17 @@
 
 <div>
   <p align="center">
-    <img align="left" alt="GitHub Language Stats" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nymphernus&theme=react&layout=compact&langs_count=6&hide=css,html,jupyter%20notebook" />
-    <img align="right" alt="GitHub Language Stats" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nymphernus&theme=react&layout=compact&langs_count=10&hide_title=true" />
+    <!-- <img align="left" alt="GitHub Language Stats" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nymphernus&theme=react&layout=donut-vertical&langs_count=6&hide=css,html,jupyter%20notebook,blade,kotlin" /> -->
+    <img align="left" alt="GitHub Language Stats" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nymphernus&theme=solarized-light&layout=compact&card_width=450&hide_title=false&custom_title=Statistics%20by%20language&langs_count=8&hide=css,html,Dockerfile,shell" />
+    <img align="right" alt="Leetcode Stats" src="https://leetcard.jacoblin.cool/nymphernus?theme=unicorn" />
   </p>
 </div>
 
+<!--
 <br><br><br><br><br><br><br><br><br><br>
-
 <div>
   <p align="center">
     <img alt="Leetcode Stats" src="https://leetcard.jacoblin.cool/nymphernus?theme=unicorn" />
   </p>
 </div>
+-->
